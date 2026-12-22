@@ -1,9 +1,9 @@
-Quality Excellence Strategy 
+Digital Operations & Process Excellence
 
-Our main capabilities portfolio is currently pending deployment. 
-For enterprise project inquiries, logistics advisory consulting, or contract partnership evaluations, please contact our director directly through your verified project channels or private message systems.
+Miclat Consulting LLC helps small and midsize teams streamline operations, reduce waste, and build repeatable systems.
 
-For direct access to active client diagnostic applications, please utilize your private project URL pathways.
-Use code with caution.
-<style>.site-footer{display:none;}</style>
-<style>.site-footer, .owner, .maintainer{display:none !important;}</style>
+Our full site is on the way. For consulting inquiries, please reach out directly at rgmiclat@gmail.com
+
+Romualdo Miclat, Founder, Miclat Consulting LLC | IASSC Certified Lean Six Sigma Black Belt (ICBB)
+
+<style>.site-footer{display:none;}</style> <style>.site-footer, .owner, .maintainer{display:none !important;}</style>
