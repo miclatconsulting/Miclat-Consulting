@@ -1,10 +1,9 @@
-Digital Operations & Process Excellence
+# Miclat Consulting LLC
 
-Miclat Consulting LLC helps small and midsize teams streamline operations, reduce waste, and build repeatable systems.
+100% asynchronous Lean Six Sigma diagnostics for manufacturing and operations teams.
 
-Our full site is on the way. For consulting inquiries, please reach out directly at rgmiclat@gmail.com
+Visit the live site and complete the Client Intake Questionnaire at [miclatconsulting.com](https://miclatconsulting.com).
 
-Romualdo Miclat, Founder, Miclat Consulting LLC  
+Romualdo Miclat, Founder
 IASSC Certified Lean Six Sigma Black Belt (ICBB)
-
-<style>.site-footer{display:none;}</style> <style>.site-footer, .owner, .maintainer{display:none !important;}</style>
+Virginia Beach, VA
